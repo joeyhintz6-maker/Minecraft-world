@@ -1,0 +1,10 @@
+Click the green "code" button in the repository
+Click the "download Zip file" button at the buttom
+Unzip the Zip file 
+Open the "Minecraft-world-main" folder
+Drag the world folder outside of the "minecraft-world-main" folder
+On windows go to file exsplorer
+In the top bar type "C:\Users\ <Your username> \AppData\Roaming\.minecraft"
+Open the "saves" folder
+Drag the world folder inside the "saves" folder
+Start minecraft
